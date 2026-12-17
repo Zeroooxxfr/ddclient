@@ -1,0 +1,34 @@
+{
+  "name": "grid-client",
+  "version": "2.0.0",
+  "description": "A customizable desktop chat companion with a native C++ helper",
+  "main": "src/main.js",
+  "author": "GRID",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build:native": "cmake -S native -B build/native && cmake --build build/native --config Release",
+    "dist:win": "npm run build:native && electron-builder --win nsis zip"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.grid.client",
+    "productName": "GRID Client",
+    "asar": true,
+    "files": ["src/**/*", "package.json"],
+    "extraResources": [
+      { "from": "build/native/Release/grid_native.exe", "to": "grid_native.exe" }
+    ],
+    "win": {
+      "target": ["nsis", "zip"],
+      "artifactName": "GRID-Client-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRID Client</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="servers"><div class="logo">G</div><div class="server active">G</div><div class="server">+</div></aside>
+  <aside class="channels">
+    <div class="brand">GRID <span>CLIENT</span></div>
+    <div class="section">WORKSPACES</div><div class="channel selected">◈　 Overview</div>
+    <div class="channel">▤　 Chat sandbox</div><div class="channel">♧　 Activity</div>
+    <div class="section">TOOLS</div><div class="channel">✦　 Badge collection</div>
+    <div class="channel">⚙　 Settings</div>
+    <div class="profile"><div class="avatar">U</div><div><b>Local User</b><small>Desktop prototype</small></div></div>
+  </aside>
+  <main>
+    <header><div><small>GRID / WORKSPACE</small><h1>Overview</h1></div><div class="status">● LOCAL MODE</div></header>
+    <section class="hero"><div class="eyebrow">YOUR SPACE. YOUR STYLE.</div><h2>Welcome to <span>GRID</span>.</h2><p>A customizable desktop companion with a native C++ helper.</p><div class="actions"><button id="nativeBtn">Check native helper</button><button class="secondary" id="themeBtn">Toggle accent</button></div><p id="nativeResult" class="result">Native helper status has not been checked.</p></section>
+    <section class="cards">
+      <article><div class="card-icon">◈</div><h3>Workspace</h3><p>A clean desktop layout for your communities and projects.</p></article>
+      <article><div class="card-icon">✦</div><h3>Cosmetic badges</h3><p>Local profile decorations. These do not grant or change official Discord badges.</p></article>
+      <article><div class="card-icon">♫</div><h3>Activity panel</h3><p>Space for a Twitch channel link and manually configured activity display.</p></article>
+    </section>
+    <section class="notice"><b>Connection status</b><p>This starter build is local-only. It does not automate Discord accounts, inject into Discord, or send messages. Add supported OAuth2/API features only with the platform's permissions.</p></section>
+    <footer>GRID Client 2.0 · C++ + JavaScript · Local prototype</footer>
+  </main>
+</div>
+<script src="renderer.js"></script>
+</body></html>
